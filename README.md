@@ -1,5 +1,5 @@
 # Hi, I'm Challagonda Nithin Reddy 👋
-. 🎓 B.Tech Computer Science Student<br>💻 Passionate about Coding and Software Development<br>🛠️ Skilled in 🐍 Python | ⚙️ C | 🌐 HTML | 🎨 CSS<br>📚 Always Learning New Technologies<br>🚀 Building Projects and Improving Every Day<br>✉️ Reach me at: challagondanithinreddy7@gmail.com
+🎓 B.Tech Computer Science Student<br>💻 Passionate about Coding and Software Development<br>🛠️ Skilled in 🐍 Python | ⚙️ C | 🌐 HTML | 🎨 CSS<br>📚 Always Learning New Technologies<br>🚀 Building Projects and Improving Every Day<br>✉️ Reach me at: challagondanithinreddy7@gmail.com
 
 
 ## 🌐 Socials:
